@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Demonstração do AGONDIN CORE, plataforma em desenvolvimento para cadastro de produtos, criação de conteúdo e aprovação humana.">
+<meta name="theme-color" content="#101411">
+<title>AGONDIN CORE | Demonstração</title>
+<link rel="stylesheet" href="style.css">
+<script src="demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#demo">Ir para a demonstração</a>
+<header class="bar"><div class="wrap nav">
+<a class="brand" href="#" aria-label="AGONDIN CORE, início"><span class="mark" aria-hidden="true">A</span><span>AGONDIN<span class="muted"> CORE</span></span></a>
+<nav aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#demo">Demonstração</a></nav>
+</div></header>
+<main>
+<section class="hero" id="sobre"><div class="wrap hero-grid">
+<div>
+<p class="status"><span></span> Em desenvolvimento</p>
+<h1>Do produto ao<br>conteúdo <em>revisado.</em></h1>
+<p class="intro">O AGONDIN CORE organiza informações e fotos de produtos, prepara conteúdo para divulgação e encaminha cada material para aprovação humana.</p>
+<a class="primary" href="#demo">Experimentar a demonstração</a>
+</div>
+<aside class="overview" aria-label="Visão do fluxo">
+<p class="eyebrow">Fluxo de trabalho</p>
+<ol>
+<li><span class="tile" aria-hidden="true">01</span><div><strong>Cadastro</strong><small>Dados e foto vinculados ao produto</small></div></li>
+<li><span class="tile" aria-hidden="true">02</span><div><strong>Criação de conteúdo</strong><small>Rascunho para conferência</small></div></li>
+<li><span class="tile" aria-hidden="true">03</span><div><strong>Aprovação humana</strong><small>Decisão explícita sobre o rascunho</small></div></li>
+</ol>
+</aside>
+</div></section>
+<section id="demo" class="demo wrap" aria-labelledby="demo-title">
+<div class="section-heading"><div><p class="eyebrow">Ambiente demonstrativo</p><h2 id="demo-title">Experimente o fluxo</h2></div><p>Use um exemplo fictício. A simulação roda no navegador e não consulta anúncios nem publica conteúdo.</p></div>
+<div class="workbench">
+<div class="steps" aria-label="Etapas da demonstração">
+<span id="step-registration" aria-current="step"><b>1</b> Cadastro</span>
+<span id="step-draft"><b>2</b> Conteúdo</span>
+<span id="step-review"><b>3</b> Aprovação</span>
+</div>
+<div class="panel">
+<noscript><p>Ative o JavaScript para experimentar a demonstração.</p></noscript>
+<section id="registration" aria-labelledby="registration-title">
+<h3 id="registration-title" tabindex="-1">Cadastrar produto</h3>
+<p>Selecione um produto fictício para conferir os dados vinculados ao cadastro.</p>
+<label for="product">Produto demonstrativo</label>
+<select id="product">
+<option value="luminaria">Luminária Aurora</option>
+<option value="organizador">Organizador Horizonte</option>
+<option value="garrafa">Garrafa Brisa</option>
+</select>
+<dl class="record"><div><dt>Identificador</dt><dd id="product-id"></dd></div><div><dt>Categoria</dt><dd id="category"></dd></div><div><dt>Origem</dt><dd>Catálogo fictício</dd></div></dl>
+<button class="primary" id="register" type="button">Confirmar cadastro</button>
+</section>
+<section id="draft" aria-labelledby="draft-title" hidden>
+<h3 id="draft-title" tabindex="-1">Preparar conteúdo</h3>
+<p>Gere um rascunho a partir dos dados do produto fictício. Você pode editar o texto antes de encaminhá-lo.</p>
+<div class="actions"><button class="primary" id="generate" type="button">Gerar rascunho</button><button class="secondary" id="back-registration" type="button">Voltar ao cadastro</button></div>
+<div id="draft-editor" hidden>
+<label for="caption">Texto do rascunho</label>
+<textarea id="caption" rows="5" maxlength="500"></textarea>
+<p class="message" id="draft-error" role="status"></p>
+<button class="primary" id="send" type="button">Enviar à revisão</button>
+</div>
+</section>
+<section id="review" aria-labelledby="review-title" hidden>
+<h3 id="review-title" tabindex="-1">Revisar conteúdo</h3>
+<p>Confira o texto e decida se o rascunho pode seguir para produção.</p>
+<blockquote id="review-text"></blockquote>
+<p id="review-status" role="status"></p>
+<div class="actions"><button class="primary" id="approve" type="button">Aprovar rascunho</button><button class="secondary" id="revise" type="button">Solicitar ajustes</button><button id="restart" class="secondary" type="button" hidden>Reiniciar demonstração</button></div>
+</section>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="wrap foot"><strong>AGONDIN CORE</strong><span>Projeto em desenvolvimento · Demonstração com dados fictícios</span></div></footer>
+</body>
+</html>
